@@ -7,6 +7,7 @@ _****- Rule bài viết ****_
 
 Trước khi hỏi 1 vấn đề bạn hãy sử dụng thanh search bên trái để tìm trước, nếu vẫn không giải quyết được mới lập topic riêng
 Bài viết không có tag sẽ không được approve. Việc này nhằằm tối ưu cho việc tìm kiếm, hỗ trợ cho những người sau. Quá 3 lần nick bạn sẽ đổi sang màu Gray.
+- Trong Group có một bài ghim tổng hợp nhiều kiến thức bổ ích các bạn có thể đọc bài sau khi đc approve vào group. 
 
 > ### **Mật khẩu kết quả của phép tính : 1+1 , viết bằng số**
 
